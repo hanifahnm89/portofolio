@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hanifah Nur Mawaddah Portofolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <b>Hanifah Nur Mawaddah</b>
+    <a href="#about">Profil</a>
+    <a href="#skills">Keahlian</a>
+    <a href="#experience">Pengalaman</a>
+    <a href="#projects">Proyek</a>
+    <a href="#contact">Kontak</a>
+    <button id="theme" type="button" aria-label="Ganti ke mode gelap">
+  <svg class="moon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/>
+  </svg>
+  <svg class="sun" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="12" r="4"/>
+    <path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/>
+  </svg>
+</button>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <section id="about" class="two">
+    <div>
+      <p>Halo, saya</p>
+      <h1>Hanifah Nur<br>Mawaddah</h1>
+      <p style="margin-top:24px">Saya mahasiswa Teknik Informatika di Universitas Brawijaya dan asisten Laboratorium Rekayasa Perangkat Lunak. Saya berfokus pada pengembangan front-end dan rekayasa perangkat lunak. Sebagai pengembang dan analis sistem, saya menerjemahkan kebutuhan pengguna menjadi alur kerja dan fitur aplikasi web.</p>
+      <div class="actions">
+        <a class="btn main" href="#projects">Lihat proyek</a>
+        <a class="btn" href="Hanifah Nur Mawaddah CV (1).pdf" download>Unduh CV</a>
+      </div>
+    </div>
+    <span class="sticker" style="--x:6%;--c:var(--sun);--r:-6deg">HTML</span>
+    <span class="sticker" style="--x:28%;--c:var(--mint);--r:4deg">CSS</span>
+    <span class="sticker" style="--x:47%;--c:var(--pink);--r:-3deg">JavaScript</span>
+    <div class="inspector" id="inspector">
+      <div class="box">
+        <div class="photo"><img src="foto porto.jpeg" alt="Foto Hanifah Nur Mawaddah"></div>
+      </div>
+      <label><span id="padText">padding: 20px</span><input type="range" min="0" max="48" value="20" data-var="pad"></label>
+      <label><span id="radText">radius: 16px</span><input type="range" min="0" max="160" value="16" data-var="rad"></label>
+    </div>
+  </section>
+
+
+  <section id="skills">
+    <h2>Keahlian</h2>
+    <div class="skill-groups">
+      <div>
+        <h3>Bahasa pemrograman</h3>
+        <ul class="skill-list">
+          <li><img src="assets/skills/html5.svg" alt="" width="32" height="32">HTML</li>
+          <li><img src="assets/skills/css3.svg" alt="" width="32" height="32">CSS</li>
+          <li><img src="assets/skills/typescript.svg" alt="" width="32" height="32">TypeScript</li>
+          <li><img src="assets/skills/javascript.svg" alt="" width="32" height="32">JavaScript</li>
+          <li><img src="assets/skills/java.svg" alt="" width="32" height="32">Java</li>
+          <li><img src="assets/skills/python.svg" alt="" width="32" height="32">Python</li>
+          <li><img src="assets/skills/php.svg" alt="" width="32" height="32">PHP</li>
+          <li><img src="assets/skills/kotlin.svg" alt="" width="32" height="32">Kotlin</li>
+          <li><img src="assets/skills/sql.svg" alt="" width="32" height="32">SQL</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Framework</h3>
+        <ul class="skill-list">
+          <li><img src="assets/skills/nextjs.svg" alt="" width="32" height="32">Next.js</li>
+          <li><img src="assets/skills/react.svg" alt="" width="32" height="32">React</li>
+          <li><img src="assets/skills/tailwindcss.svg" alt="" width="32" height="32">Tailwind CSS</li>
+          <li><img src="assets/skills/laravel.svg" alt="" width="32" height="32">Laravel</li>
+          <li><img src="assets/skills/prisma.svg" alt="" width="32" height="32">Prisma</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Alat</h3>
+        <ul class="skill-list">
+          <li><img src="assets/skills/git.svg" alt="" width="32" height="32">Git</li>
+          <li><img src="assets/skills/figma.svg" alt="" width="32" height="32">Figma</li>
+          <li><img src="assets/skills/postgresql.svg" alt="" width="32" height="32">PostgreSQL</li>
+          <li><img src="assets/skills/mysql.svg" alt="" width="32" height="32">MySQL</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Softskills</h3>
+        <ul class="skill-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13H9l-6 4z M7 9h10 M7 13h6"/></svg>Komunikasi</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l5 5 4-8 4 8 5-5-2 12H5z M6 21h12"/></svg>Kepemimpinan</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9z M10 21h4"/></svg>Pemecahan masalah</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M1 21a7 7 0 0 1 14 0 M16 4a4 4 0 0 1 0 8 M17 15q5 0 5 6"/></svg>Kerja sama tim</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Pengalaman</h2>
+    <div class="two" style="margin-top:24px">
+      <div>
+        <h3 style="margin-bottom:16px">Akademik</h3>
+        <article class="entry reveal">
+          <h3>Asisten Laboratorium Rekayasa Perangkat Lunak</h3>
+          <small>April 2026 &ndash; sekarang</small>
+          <ul>
+            <li>Menyusun modul pelatihan AI untuk tiga sesi yang dibawakan oleh tiga dosen bagi 60 guru SMK Negeri 5 Malang.</li>
+            <li>Mendampingi dosen selama pelatihan, mendokumentasikan kegiatan, menulis berita untuk situs FILKOM, dan menyusun draf artikel jurnal pengabdian masyarakat.</li>
+          </ul>
+        </article>
+        <article class="entry reveal">
+          <h3>Asisten Praktikum Analisis dan Perancangan Perangkat Lunak</h3>
+          <small>Agustus &ndash; November 2026</small>
+          <ul>
+            <li>Membimbing 42 mahasiswa dalam analisis kebutuhan perangkat lunak dan memberikan masukan teknis untuk 10 proyek pengembangan sistem.</li>
+          </ul>
+        </article>
+        <article class="entry reveal">
+          <h3>Asisten Praktikum Pemrograman Lanjut</h3>
+          <small>Maret &ndash; Juni 2026</small>
+          <ul>
+            <li>Membimbing 40 mahasiswa dalam pemrograman berorientasi objek, menyusun modul praktikum dan soal ujian, serta menilai tugas pemrograman mingguan.</li>
+          </ul>
+        </article>
+      </div>
+      <div>
+        <h3 style="margin-bottom:16px">Organisasi</h3>
+        <article class="entry reveal">
+          <h3>Internal Resource Empowerment of Student Advocacy and Welfare</h3>
+          <small>BEM FILKOM UB, Februari 2026 &ndash; sekarang</small>
+          <ul>
+            <li>Menjadi konselor sebaya utama bagi staf kementerian untuk mendukung kesejahteraan dan rasa aman dalam tim.</li>
+            <li>Memimpin pemantauan dan evaluasi kinerja internal.</li>
+          </ul>
+        </article>
+        <article class="entry reveal">
+          <h3>Staf Kementerian Advokasi dan Kesejahteraan Mahasiswa</h3>
+          <small>BEM FILKOM UB, Februari &ndash; Desember 2025</small>
+          <ul>
+            <li>Membagikan informasi tentang lebih dari 30 beasiswa dan mengelola data lebih dari 80 penerima beasiswa.</li>
+            <li>Merintis dan mengelola saluran WhatsApp beasiswa dengan lebih dari 1.200 pengikut aktif.</li>
+          </ul>
+        </article>
+        <article class="entry reveal">
+          <h3>Sekretaris OSIS SMA Dwiwarna (OSDW)</h3>
+          <small>Agustus 2022 &ndash; September 2023</small>
+        </article>
+      </div>
+      <div style="grid-column:1 / -1">
+        <h3 style="margin-bottom:16px">Kepanitiaan</h3>
+        <article class="entry reveal">
+          <h3>Hubungan Masyarakat, Suarkan Asa 2025</h3>
+          <small>Agustus &ndash; November 2025</small>
+          <ul>
+            <li>Mempromosikan acara dan mengoordinasikan komunikasi dengan lebih dari 40 peserta dan pembicara.</li>
+            <li>Mengelola grup komunikasi, membagikan informasi teknis, dan meliput kegiatan secara langsung.</li>
+          </ul>
+        </article>
+        <article class="entry reveal">
+          <h3>Fasilitator, PKKMB &amp; Startup Academy</h3>
+          <small>Agustus &ndash; November 2025</small>
+          <ul>
+            <li>Mendampingi 40 mahasiswa baru dan menjawab pertanyaan seputar FILKOM dan PKKMB.</li>
+            <li>Menangani izin, berkoordinasi dengan Crisis Center terkait kendala perangkat dan tugas, serta merekap nilai dan partisipasi mahasiswa.</li>
+          </ul>
+        </article>
+        <article class="entry reveal">
+          <h3>Wakil Ketua Divisi Pengembangan Bisnis, FILKOM Awarding Festival (FILAFEST) 2025</h3>
+          <small>Maret &ndash; November 2025</small>
+          <ul>
+            <li>Menggaet lima sponsor dan menggalang dana untuk kebutuhan operasional acara.</li>
+            <li>Mengelola arus kas divisi dengan mencatat pemasukan dan memantau pengeluaran.</li>
+          </ul>
+        </article>
+        <article class="entry reveal">
+          <h3>Sekretaris, Scholarship Festival (SCHOTIVAL) 2025</h3>
+          <small>April &ndash; September 2025</small>
+          <ul>
+            <li>Menyusun dan mengarsipkan proposal, kerangka acuan kerja (TOR), serta laporan pertanggungjawaban.</li>
+            <li>Mengelola data panitia dan peserta serta memastikan kelengkapan dokumen sebelum, selama, dan setelah acara.</li>
+          </ul>
+        </article>
+        <article class="entry reveal">
+          <h3>Ketua Divisi Acara, Scholarship On The Go 2025</h3>
+          <small>April &ndash; Agustus 2025</small>
+          <ul>
+            <li>Menjadi penanggung jawab acara yang diikuti lebih dari 120 peserta. Menyusun konsep, susunan acara, kerangka acuan kerja, dan nota kesepahaman.</li>
+            <li>Memberikan arahan kepada pembicara dan pembawa acara serta memastikan kegiatan berjalan sesuai jadwal.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Proyek</h2>
+    <div class="filters">
+      <button type="button" data-f="" aria-pressed="true">Semua</button>
+      <button type="button" data-f="Next.js">Next.js</button>
+      <button type="button" data-f="Prisma">Prisma</button>
+      <button type="button" data-f="Laravel">Laravel</button>
+      <button type="button" data-f="Godot">Godot</button>
+      <button type="button" data-f="Kotlin">Kotlin</button>
+    </div>
+    <div class="projects">
+      <article class="project">
+        <div class="thumb"><h3 style="font-size:2rem">AERIS</h3></div>
+        <div class="body">
+          <p><strong>Pemantauan kualitas udara berbasis AI</strong></p>
+          <p style="margin-top:12px">Pengguna dapat memantau kadar PM2.5, melihat prakiraan kualitas udara, dan menerima peringatan saat kualitas udara memburuk.</p>
+          <p class="tags">Next.js / React / TypeScript / Tailwind CSS</p>
+          <div class="links"><a href="https://github.com/Geisarrr/AERIS-AI-Powered-Air-Intelligence-Platform">Lihat AERIS di GitHub</a></div>
+        </div>
+      </article>
+      <article class="project">
+        <div class="thumb"><h3 style="font-size:2rem">SEAPEDIA</h3></div>
+        <div class="body">
+          <p><strong>Marketplace berbasis website</strong></p>
+          <p style="margin-top:12px">SEAPEDIA menghubungkan pembeli, penjual, kurir, dan admin dalam satu platform. Pembeli dapat menggunakan saldo dompet dan kode promo saat berbelanja. Jika pesanan kedaluwarsa, sistem otomatis mengembalikan dana dan memperbarui stok.</p>
+          <p class="tags">Next.js / React / TypeScript / Tailwind CSS / Prisma / PostgreSQL</p>
+          <div class="links"><a href="https://github.com/hanifahnm89/seapedia_compfest">Lihat SEAPEDIA di GitHub</a></div>
+        </div>
+      </article>
+      <article class="project">
+        <div class="thumb"><h3 style="font-size:2rem">LUMINA</h3></div>
+        <div class="body">
+          <p><strong>Pengelola tugas mahasiswa</strong></p>
+          <p style="margin-top:12px">Mahasiswa dapat mengelompokkan tugas berdasarkan mata kuliah, prioritas, dan tenggat. Kalender bulanan menampilkan jadwal pengumpulan, sementara dasbor merangkum progres pengerjaan tugas.</p>
+          <p class="tags">Laravel 12 / PHP / MySQL / Tailwind CSS / PHPUnit</p>
+          <div class="links"><a href="https://github.com/hanifahnm89/LUMINA-Sistem-Manajemen-Tugas-Untuk-Mahasiswa">Lihat LUMINA di GitHub</a></div>
+        </div>
+      </article>
+      <article class="project">
+        <div class="thumb"><h3 style="font-size:2rem">EcoMission</h3></div>
+        <div class="body">
+          <p><strong>Game edukasi pemilahan sampah</strong></p>
+          <p style="margin-top:12px">Dalam gim 2D ini, pemain belajar memilah sampah dengan memilih tempat sampah yang tepat untuk setiap benda. Pemain berlatih membedakan sampah organik, anorganik, dan limbah bahan berbahaya dan beracun (B3).</p>
+          <p class="tags">Godot / UI/UX / 2D</p>
+          <div class="links"><a href="https://github.com/RosyidaDimitri/EcoMission">Lihat EcoMission di GitHub</a></div>
+        </div>
+      </article>
+      <article class="project">
+        <div class="thumb"><h3 style="font-size:2rem">Panenku</h3></div>
+        <div class="body">
+          <p><strong>Aplikasi jual beli hasil panen langsung dari petani</strong></p>
+          <p style="margin-top:12px">Panenku menghubungkan petani dan pembeli melalui aplikasi Android. Petani dapat mengelola katalog dan stok hasil panen, sedangkan pembeli dapat memesan produk, membayar, dan melaporkan kendala transaksi kepada admin.</p>
+          <p class="tags">Android / Kotlin / Jetpack Compose</p>
+          <div class="links"><a href="https://github.com/Geisarrr/Panenku">Lihat Panenku di GitHub</a></div>
+        </div>
+      </article>
+      <article class="project">
+        <div class="thumb"><h3 style="font-size:2rem">SISTECH CAFE</h3></div>
+        <div class="body">
+          <p><strong>Tugas syarat bootcamp</strong></p>
+          <p style="margin-top:12px">Pengunjung dapat menjelajahi menu, melihat promo, dan mengenal cerita di balik SISTECH CAFE. Situs ini juga memperkenalkan bagaimana kedai tersebut mengangkat kisah perempuan Indonesia melalui produk dan identitas mereknya.</p>
+          <p class="tags">Next.js / React / TypeScript / Tailwind CSS</p>
+          <div class="links">
+            <a href="https://github.com/hanifahnm89/sistech_fe_portoprogram">GitHub</a>
+            <a href="https://sistech-fe-portoprogram.vercel.app/">Lihat demo</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Kontak</h2>
+    <p>Saya terbuka untuk kesempatan magang di bidang pengembangan front-end.</p>
+    <div class="actions">
+      <a class="btn main" href="mailto:ifha.hanifah08@gmail.com">ifha.hanifah08@gmail.com</a>
+      <button id="copy" class="btn" type="button" data-email="ifha.hanifah08@gmail.com">Salin email</button>
+      <a class="btn" href="tel:+6281355760225">+62 813 5576 0225</a>
+      <a class="btn" href="https://www.linkedin.com/in/hanifah-nur-mawaddah">LinkedIn</a>
+      <a class="btn" href="https://github.com/hanifahnm89">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap"><small>&copy; <span id="year"></span> Hanifah Nur Mawaddah</small></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
